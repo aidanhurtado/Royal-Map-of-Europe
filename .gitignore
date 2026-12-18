@@ -1,0 +1,22 @@
+# R and RStudio files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+# Operating system files
+.DS_Store
+Thumbs.db
+# Local spatial data and original assets
+/data-raw/
+/data-processed/
+/database/
+/basemap/
+/assets/
+/outputs/
+# Credentials and secrets
+.Renviron
+.env
+.env.*
+# Temporary files
+*.tmp
+*.log
